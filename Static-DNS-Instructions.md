@@ -37,6 +37,5 @@ Removing IP address from host
 Get current IPs set for the host.
 `hm_staticdns getdnsaddresses host1.hm.foo.com`
 
-### 3. Verification
-The healthchecks would be added immediately to schedule. This can be verified using the **hm_stat** utility.
+
 
